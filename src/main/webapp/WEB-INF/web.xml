@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app>
+    <servlet>
+        <servlet-name>ListeEtudiantsServlet</servlet-name>
+        <servlet-class>com.ilyass.servlets.ListeEtudiantsServlet</servlet-class>
+    </servlet>
+    
+    
+    <servlet>
+    <servlet-name>ListeMatieresServlet</servlet-name>
+    <servlet-class>com.ilyass.servlets.ListeMatieresServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>ListeMatieresServlet</servlet-name>
+    <url-pattern>/ListeMatieresServlet</url-pattern>
+</servlet-mapping>
+
+    <servlet-mapping>
+        <servlet-name>ListeEtudiantsServlet</servlet-name>
+        <url-pattern>/etudiants</url-pattern>
+    </servlet-mapping>
+</web-app>
